@@ -29,9 +29,9 @@ Las notas de cada versión están en las secciones *Releases* de los repositorio
 
 *Variables de entorno de la API en Render*
 
-<p align="center"><strong>[CAPTURA 26: guardar como assets/sprint4/deploy-render-env.png y reemplazar este marcador por la imagen. Panel Environment del servicio destilatech-platform en Render con los nombres TokenSettings__Secret y DemoAccounts__Password (valores ocultos).]</strong></p>
+<p align="center"><img src="assets/sprint4/deploy-render-env.png" alt="Variables de entorno de la API en Render" width="760"></p>
 
-*Nota.* Captura propia (2026).
+*Nota.* Captura propia de Render (2026). Los valores de las variables permanecen ocultos.
 
 *Descripción.* Variables de entorno de la API desplegada: los valores de los secretos permanecen ocultos.
 
@@ -39,9 +39,9 @@ Las notas de cada versión están en las secciones *Releases* de los repositorio
 
 *Despliegue de la API 2.0.0 en Render*
 
-<p align="center"><strong>[CAPTURA 27: guardar como assets/sprint4/deploy-render-live.png y reemplazar este marcador por la imagen. Panel Events o Deploys del servicio en Render con el despliegue en estado Live del commit 8d1f47e.]</strong></p>
+<p align="center"><img src="assets/sprint4/deploy-render-live.png" alt="Despliegue de la API 2.0.0 en Render" width="760"></p>
 
-*Nota.* Captura propia (2026).
+*Nota.* Captura propia de Render (2026).
 
 *Descripción.* Despliegue de la versión 2.0.0 de la API en estado *Live* en Render, con el commit de la versión.
 

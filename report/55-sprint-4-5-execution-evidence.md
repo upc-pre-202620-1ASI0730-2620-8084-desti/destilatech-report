@@ -124,9 +124,9 @@ El logro del Sprint 4 es el ciclo completo de acceso al producto: un visitante a
 
 *API 2.0.0 en ejecución local con Docker*
 
-<p align="center"><strong>[CAPTURA 17: guardar como assets/sprint4/api-docker-run.png y reemplazar este marcador por la imagen. Terminal con docker compose up -d --build y el registro de la API iniciada (sin mostrar el valor del secreto del token).]</strong></p>
+<p align="center"><img src="assets/sprint4/api-docker-run.png" alt="API 2.0.0 en ejecución local con Docker" width="760"></p>
 
-*Nota.* Captura propia (2026).
+*Nota.* Salida de la terminal al ejecutar `docker compose` (2026). Para no ocupar el puerto 8080, que usaba otro proyecto, la API se publicó en el puerto 8090 con un archivo adicional (`docker-port.yml`) que solo cambia el puerto; el secreto del token no aparece en la salida.
 
 *Descripción.* La API inicia con MySQL, aplica las migraciones y publica la documentación en Scalar; el secreto del token y la contraseña de las cuentas de demostración se leen de variables de entorno.
 
