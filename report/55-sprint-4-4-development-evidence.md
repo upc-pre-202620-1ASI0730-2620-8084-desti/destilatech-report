@@ -2,11 +2,11 @@
 
 Durante el Sprint 4 se implementó la autenticación en los tres repositorios del producto. En `destilatech-platform` (<https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-platform>), la rama `feature/iam-authentication` incorporó el cifrado de contraseñas con BCrypt, la emisión y la validación de tokens JWT, el *middleware* de autorización de solicitudes con los atributos `[Authorize]` y `[AllowAnonymous]`, el endpoint `POST /api/v1/tokens` y la protección de los endpoints de cada *bounded context*; se integró a `develop` mediante el Pull Request #12 y se publicó como la versión 2.0.0 mediante el Pull Request #13. En `destilatech-webapp` (<https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-webapp>), la misma rama incorporó el contexto IAM de Vue 3 con PrimeVue y Pinia (vistas de registro e inicio de sesión, *store*, interceptor del token, guardia de rutas, menú de cuenta y aviso de la prueba gratuita); se integró con el Pull Request #10 y se publicó como la versión 3.0.0. En `destilatech-website` (<https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-website>), la rama `feature/free-trial-cta` incorporó los botones de prueba gratuita y de suscripción; se integró con el Pull Request #4 y se publicó como la versión 4.0.0. Los commits siguen Conventional Commits y cada integrante los registró desde su propia cuenta. Las tablas no incluyen los commits de integración (*merge*) de los Pull Requests.
 
-**Repositorio de la API:** destilatech-platform (<https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-platform>)
+**Repositorio del platform:** destilatech-platform (<https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-platform>)
 
 **Tabla 33**
 
-*Commits del repositorio de la API (destilatech-platform) en el Sprint 4*
+*Commits del repositorio del platform (destilatech-platform) en el Sprint 4*
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 | :-------------------- | :---------- | :----------------------------------- | :----------- | :---------- | :----------: |
@@ -25,21 +25,21 @@ Durante el Sprint 4 se implementó la autenticación en los tres repositorios de
 | `upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-platform` | `feature/iam-authentication` | [`3aaeda8`](https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-platform/commit/3aaeda8) | feat(analytics): protect the analytics endpoints | — | 2026-11-24 |
 | `upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-platform` | `feature/iam-authentication` | [`ff5a5b9`](https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-platform/commit/ff5a5b9) | docs(readme): document authentication and secrets | — | 2026-11-24 |
 
-**Figura 209**
+**Figura 215**
 
-*Commits de la API en el Sprint 4*
+*Commits del platform en el Sprint 4*
 
-<p align="center"><img src="assets/sprint4/commits-platform-sprint4.png" alt="Commits de la API en el Sprint 4" width="760"></p>
+<p align="center"><img src="assets/sprint4/commits-platform-sprint4.png" alt="Commits del platform en el Sprint 4" width="760"></p>
 
 *Nota.* Captura propia (2026).
 
 *Descripción.* Historial de `destilatech-platform` con los 14 commits del Sprint 4, del cifrado de contraseñas y la emisión de tokens a la protección de los endpoints de Billing, Production, Alerts, Orders, Inventory y Analytics, la lectura de los secretos desde el entorno y la documentación de la autenticación.
 
-**Repositorio de la aplicación web:** destilatech-webapp (<https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-webapp>)
+**Repositorio de la web app:** destilatech-webapp (<https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-webapp>)
 
 **Tabla 34**
 
-*Commits del repositorio de la aplicación web (destilatech-webapp) en el Sprint 4*
+*Commits del repositorio de la web app (destilatech-webapp) en el Sprint 4*
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 | :-------------------- | :---------- | :----------------------------------- | :----------- | :---------- | :----------: |
@@ -55,21 +55,21 @@ Durante el Sprint 4 se implementó la autenticación en los tres repositorios de
 | `upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-webapp` | `feature/iam-authentication` | [`6296ca6`](https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-webapp/commit/6296ca6) | docs(readme): document sign up, sign in and the free trial | — | 2026-11-25 |
 | `upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-webapp` | `develop` | [`da40ed7`](https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-webapp/commit/da40ed7) | chore(release): bump version to 3.0.0 | — | 2026-11-27 |
 
-**Figura 210**
+**Figura 216**
 
-*Commits de la aplicación web en el Sprint 4*
+*Commits de la web app en el Sprint 4*
 
-<p align="center"><img src="assets/sprint4/commits-webapp-sprint4.png" alt="Commits de la aplicación web en el Sprint 4" width="760"></p>
+<p align="center"><img src="assets/sprint4/commits-webapp-sprint4.png" alt="Commits de la web app en el Sprint 4" width="760"></p>
 
 *Nota.* Captura propia (2026).
 
 *Descripción.* Historial de `destilatech-webapp` con los 11 commits del Sprint 4: la sesión y el token en cada solicitud, los comandos y el *store* de IAM, las vistas de registro e inicio de sesión, la guardia de rutas, el menú de cuenta, el aviso de la prueba gratuita, el enlace de los términos y la versión 3.0.0.
 
-**Repositorio de la landing page:** destilatech-website (<https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-website>)
+**Repositorio del website:** destilatech-website (<https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-website>)
 
 **Tabla 35**
 
-*Commits del repositorio de la landing page (destilatech-website) en el Sprint 4*
+*Commits del repositorio del website (destilatech-website) en el Sprint 4*
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 | :-------------------- | :---------- | :----------------------------------- | :----------- | :---------- | :----------: |
@@ -79,21 +79,21 @@ Durante el Sprint 4 se implementó la autenticación en los tres repositorios de
 | `upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-website` | `feature/free-trial-cta` | [`5f8e46a`](https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-website/commit/5f8e46a) | style(landing): style the segment and trial buttons | — | 2026-11-25 |
 | `upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-website` | `feature/free-trial-cta` | [`736d46a`](https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-website/commit/736d46a) | docs(readme): document the free trial and subscribe buttons | — | 2026-11-25 |
 
-**Figura 211**
+**Figura 217**
 
-*Commits de la landing page en el Sprint 4*
+*Commits del website en el Sprint 4*
 
-<p align="center"><img src="assets/sprint4/commits-website-sprint4.png" alt="Commits de la landing page en el Sprint 4" width="760"></p>
+<p align="center"><img src="assets/sprint4/commits-website-sprint4.png" alt="Commits del website en el Sprint 4" width="760"></p>
 
 *Nota.* Captura propia (2026).
 
 *Descripción.* Historial de `destilatech-website` con los 5 commits del Sprint 4: los textos de la prueba gratuita y de la suscripción, los botones del encabezado, del pie de página, de cada segmento y de cada plan, sus estilos y la documentación.
 
-**Figura 212**
+**Figura 218**
 
 *Commits del repositorio del informe en el Sprint 4*
 
-<p align="center"><strong>[CAPTURA 5: guardar como assets/sprint4/commits-report-sprint4.png y reemplazar este marcador por la imagen. Historial de commits del repositorio destilatech-report en GitHub con la documentación del Sprint 4 (rama develop).]</strong></p>
+<p align="center"><img src="assets/sprint4/commits-report-sprint4.png" alt="Commits del repositorio del informe en el Sprint 4" width="760"></p>
 
 *Nota.* Captura de GitHub (2026).
 
