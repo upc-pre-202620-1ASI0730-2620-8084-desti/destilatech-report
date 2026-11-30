@@ -2,7 +2,7 @@
 
 El logro del Sprint 4 es el ciclo completo de acceso al producto: un visitante abre el website, pulsa un botón de prueba gratuita, crea su cuenta en la web app, inicia sesión, usa la aplicación con los datos de su cuenta, ve los días que le quedan de prueba y cierra sesión. El platform se ejecuta de forma local con MySQL (con `docker compose up -d --build` o con `dotnet run`) y necesita las variables `TokenSettings__Secret` y `DemoAccounts__Password`; la web app exige iniciar sesión en todas sus rutas salvo `/login` y `/register`, y envía el token en cada solicitud.
 
-**Video de navegación:** [COMPLETAR: URL del video de navegación del Sprint 4 (website, registro, inicio de sesión, aviso de la prueba, cierre de sesión y acceso protegido)]
+**Video de navegación:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418755_upc_edu_pe/IQDGqp_-k6yHTJQfibr9FN4yAeZj-RcShafgYgbMEx-Csx0?e=OECpVD>
 
 **Website 4.0.0.** Las siguientes capturas muestran los botones nuevos sobre el website publicado en GitHub Pages (<https://upc-pre-202620-1asi0730-2620-8084-desti.github.io/destilatech-website/>), cuyos botones abren el registro de la web app (<https://destilatech-webapp.web.app/register>).
 
