@@ -10,15 +10,15 @@ El Sprint 2 se dedicó a construir la primera versión de la aplicación web (*W
 
 | Sprint # | Sprint 2 |
 | :---------- | :------------------------------------------- |
-| **Antecedentes de la planificación** | Con la landing page publicada y el Product Backlog priorizado (sección 3.3), el equipo decidió construir la primera versión de la aplicación web con las historias de interfaz de seis *bounded contexts*. Los endpoints de la RESTful API (épica EP10) se dejaron para el sprint del *backend*. Antes de este sprint se retiró del equipo Domenack Angeles, Miguel; desde el Sprint 2 el equipo está conformado por cuatro integrantes. |
-| **Fecha** | 2026-09-29 |
-| **Hora** | 11:00 a.m. |
-| **Ubicación** | Reunión virtual (WhatsApp, Discord y Google Meet) |
-| **Preparada por** | Santiago Atanacio, Jairo Mathias |
-| **Asistentes** | Fernandez Seer, Mario Alonso; Santiago Atanacio, Jairo Mathias; Almandroz Carbajal, Pierina Marysabel; Condor Sandoval, Jean Pierre |
+| **Planning Background** | Con la landing page publicada y el Product Backlog priorizado (sección 3.3), el equipo decidió construir la primera versión de la aplicación web con las historias de interfaz de seis *bounded contexts*. Los endpoints de la RESTful API (épica EP10) se dejaron para el sprint del *backend*. Antes de este sprint se retiró del equipo Domenack Angeles, Miguel; desde el Sprint 2 el equipo está conformado por cuatro integrantes. |
+| **Date** | 2026-09-29 |
+| **Time** | 11:00 a.m. |
+| **Location** | Reunión virtual (WhatsApp, Discord y Google Meet) |
+| **Prepared by** | Santiago Atanacio, Jairo Mathias |
+| **Attendees** | Fernandez Seer, Mario Alonso; Santiago Atanacio, Jairo Mathias; Almandroz Carbajal, Pierina Marysabel; Condor Sandoval, Jean Pierre |
 | **Sprint 1 Review Summary** | La landing page se publicó en GitHub Pages con las siete secciones previstas (Header, Description, Goals, Pricing, Impact, Platform Features y Footer), el selector de idioma ES / EN y el botón de prueba gratuita de 14 días. Al cierre del tablero quedaba en To Review la tarjeta «Mock-up móvil de la landing page». |
 | **Sprint 1 Retrospective Summary** | Funcionó el reparto de la landing page por secciones y la coordinación por Discord. A mejorar: los 11 commits de la landing se registraron desde una sola cuenta y con el tipo `docs`, lo que impidió medir aportes individuales. Para el Sprint 2 se trabaja con ramas `feature/*` por *bounded context*, cada integrante desde su propia cuenta y con mensajes en formato Conventional Commits. |
-| **Sprint 2 Goal** | *Our focus is on* que el productor y el comercializador de pisco puedan controlar su operación desde una sola plataforma: el productor, registrar sus lotes y vigilar las condiciones del proceso con lecturas simuladas; el comercializador, controlar su stock, registrar clientes y pedidos, y saber cuándo reponer. *We believe it delivers* visibilidad del estado de su producción y de su inventario sin cuadernos ni hojas de cálculo, y un aviso oportuno antes de perder un lote o de quedarse sin producto. *This will be confirmed when* un productor de demostración pueda registrar un lote, ver sus lecturas y recibir una alerta cuando una variable salga de su rango, y un comercializador de demostración pueda registrar un pedido, ver el stock descontado y recibir la sugerencia de reposición de un producto con stock bajo. |
+| **Sprint 2 Goal** | *Our focus is on* enabling pisco producers and resellers to control their operation from a single platform: the producer, by registering batches and monitoring the process conditions with simulated readings; the reseller, by controlling stock, registering customers and orders, and knowing when to replenish. *We believe it delivers* visibility of the status of their production and inventory without notebooks or spreadsheets, and a timely warning before losing a batch or running out of product. *This will be confirmed when* a demo producer can register a batch, view its readings and receive an alert when a variable leaves its range, and a demo reseller can register an order, see the deducted stock and receive the replenishment suggestion for a low-stock product. |
 | **Sprint 2 Velocity** | 347 horas de trabajo planificadas por el equipo. |
 | **Sum of Story Points** | 92 Story Points (29 historias de usuario). |
 
@@ -40,15 +40,15 @@ En el Sprint 2 los aspectos son los módulos de la aplicación, que coinciden co
 
 El Sprint Backlog 2 contiene las historias de interfaz de seis *bounded contexts* que forman la primera versión de la aplicación web, divididas en tareas, más las tareas técnicas transversales (*Shared Kernel*, estructura de la aplicación, Fake API, internacionalización y selector de usuario) y las tareas de pruebas funcionales de la aplicación. Cada tarea es una tarea de ingeniería (*Engineering Task*) estimada en horas de planificación, con un mínimo de 4 y un máximo de 8 horas por tarea.
 
-**Tablero del equipo en Trello:** [https://trello.com/b/iWweMlhI/sprint-backlog-2-destilatech](https://trello.com/b/iWweMlhI/sprint-backlog-2-destilatech) (listas Goal, Stories, To-Do, In-Process, To-Review, To-Fix y Done)
+**Tablero del equipo en Trello:** <https://trello.com/b/iWweMlhI/sprint-backlog-2-destilatech> (listas Goal, Stories, To-Do, In-Process, To-Review, To-Fix y Done)
 
-**Figura 136**
+**Figura 141**
 
 *Tablero del Sprint 2 en Trello*
 
 <p align="center"><img src="assets/md-images-front-matter/trello-sprint2.png" alt="Tablero Sprint Backlog 2 - Destilatech en Trello" width="720"></p>
 
-*Nota.* Captura propia de Trello (2026). Tablero público disponible en [https://trello.com/b/iWweMlhI/sprint-backlog-2-destilatech](https://trello.com/b/iWweMlhI/sprint-backlog-2-destilatech).
+*Nota.* Captura propia de Trello (2026). Tablero público disponible en <https://trello.com/b/iWweMlhI/sprint-backlog-2-destilatech>.
 
 *Descripción.* El tablero «Sprint Backlog 2 - Destilatech» tiene siete listas: Goal, con la meta del sprint; Stories, con 31 tarjetas (29 historias de usuario con su puntaje en Story Points y 2 tarjetas de tareas técnicas sin historia: las transversales y las de pruebas); To-Do, In-Process, To-Review y To-Fix, sin tarjetas; y Done, con las 72 tarjetas de tareas de ingeniería (TK-01 a TK-72) terminadas, cada una con su fecha de entrega y su responsable. La captura muestra el final de la lista Done; la columna se desplaza para ver las demás tarjetas.
 
@@ -60,67 +60,67 @@ El Sprint Backlog 2 contiene las historias de interfaz de seis *bounded contexts
 
 | User Story Id | User Story Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
 | :---------- | :---------- | :---------- | :---------- | :------------------------------------------- | :----------: | :----------- | :----------: |
-| **US04** | Ver dashboard de producción | TK-01 | Producer Dashboard View & KPI Indicators | Alcance: `dashboard.vue` y `producer-dashboard.vue` con la distribución de bloques; `kpi-card.vue` y cálculo de los indicadores en `analytics.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US04** | Ver dashboard de producción | TK-02 | Recent Activity Feed & Volume Chart | Alcance: `recent-activity.vue` y gráfico de volumen por lote. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US05** | Ver dashboard comercial | TK-03 | Retailer Dashboard View & Indicators | Alcance: `retailer-dashboard.vue` con la distribución de bloques; Indicadores de ventas, pedidos abiertos, stock bajo y productos en `analytics.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US05** | Ver dashboard comercial | TK-04 | Recent Orders Table & Inventory Movement Chart | Alcance: Tabla de pedidos recientes y gráfico de movimiento de inventario. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US12** | Registrar producto | TK-05 | Product Domain & Inventory API | Alcance: `product.entity.js`, `product.assembler.js` y registro de productos en `inventory-api.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US12** | Registrar producto | TK-06 | Product Form Dialog & Validation | Alcance: `product-form-dialog.vue` con validación de campos obligatorios. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US13** | Registrar movimiento de inventario | TK-07 | Stock Movement Domain & Update Rules | Alcance: `stock-movement.entity.js`, `register-stock-movement.command.js` y `stock-movement.assembler.js`; Regla de salida mayor al stock y actualización en `inventory.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US13** | Registrar movimiento de inventario | TK-08 | Stock Movement Dialog | Alcance: `stock-movement-dialog.vue` para entradas y salidas. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US14** | Consultar stock disponible | TK-09 | Inventory Overview View | Alcance: `inventory-overview.vue` con la lista y los indicadores de inventario. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US14** | Consultar stock disponible | TK-10 | Stock Status Tag & Filters | Alcance: `stock-status-tag.vue` y filtros por estado óptimo, bajo y crítico. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US15** | Configurar umbral de stock bajo | TK-11 | Threshold Dialog | Alcance: `threshold-dialog.vue` para configurar el umbral de stock bajo. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US15** | Configurar umbral de stock bajo | TK-12 | Threshold Validation & Persistence | Alcance: Validación del umbral y actualización del `stock-item` en `inventory.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US16** | Visualizar y atender alertas | TK-13 | Alert Domain & API | Alcance: `alert.entity.js`, `raise-alert.command.js`, `alert.assembler.js` y `alerts-api.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US16** | Visualizar y atender alertas | TK-14 | Alerts Inbox View & Mark as Attended | Alcance: `alerts-inbox.vue` y `alert-item.vue`; Acción de marcar una alerta como atendida en `alerts.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US06** | Registrar lote de producción | TK-15 | Batch Domain & Registration Rules | Alcance: `production-batch.entity.js`, `register-batch.command.js` y `production-batch.assembler.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Fernandez Seer, Mario Alonso | Done |
-| **US06** | Registrar lote de producción | TK-16 | Batch Form Dialog & Management View | Alcance: `batch-form-dialog.vue` con validación; `batch-management.vue` con el listado de lotes. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Fernandez Seer, Mario Alonso | Done |
-| **US07** | Actualizar estado de un lote | TK-17 | Batch Stage Model & Transitions | Alcance: `batch-stage.js` con las etapas y las transiciones permitidas. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Fernandez Seer, Mario Alonso | Done |
-| **US07** | Actualizar estado de un lote | TK-18 | Advance Stage Dialog & Stage Tag | Alcance: `advance-stage-dialog.vue` y `batch-stage-tag.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Fernandez Seer, Mario Alonso | Done |
-| **US08** | Consultar historial de un lote | TK-19 | Batch Detail View | Alcance: `batch-detail.vue` con el resumen del lote. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Fernandez Seer, Mario Alonso | Done |
-| **US08** | Consultar historial de un lote | TK-20 | Stage Timeline & Traceability | Alcance: Línea de tiempo con la trazabilidad de las etapas del lote. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Fernandez Seer, Mario Alonso | Done |
-| **US43** | Registrar el embotellado de un lote | TK-21 | Bottling Dialog | Alcance: Registro de la cantidad embotellada y del producto vinculado en `advance-stage-dialog.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Fernandez Seer, Mario Alonso | Done |
-| **US43** | Registrar el embotellado de un lote | TK-22 | Add Stock on Bottling | Alcance: Suma de las botellas al stock del producto vinculado. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Fernandez Seer, Mario Alonso | Done |
-| **US17** | Registrar cliente | TK-23 | Customer Domain & API | Alcance: `customer.entity.js`, `customer.assembler.js` y registro de clientes en `orders-api.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Santiago Atanacio, Jairo Mathias | Done |
-| **US17** | Registrar cliente | TK-24 | Customers View & Form | Alcance: `customers-list.vue` y `customer-form-dialog.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Santiago Atanacio, Jairo Mathias | Done |
-| **US18** | Registrar pedido | TK-25 | Order Domain & Stock Discount | Alcance: `order.entity.js`, `order-line.js` y `order.assembler.js`; Descuento del stock de cada línea al registrar el pedido. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Santiago Atanacio, Jairo Mathias | Done |
-| **US18** | Registrar pedido | TK-26 | Order Form Dialog with Product Lines | Alcance: `order-form-dialog.vue` con líneas de producto. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Santiago Atanacio, Jairo Mathias | Done |
-| **US19** | Consultar historial de pedidos | TK-27 | Orders List View & Search | Alcance: `orders-list.vue` con la búsqueda por código o cliente. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Santiago Atanacio, Jairo Mathias | Done |
-| **US19** | Consultar historial de pedidos | TK-28 | Order Status Actions | Alcance: `order-status-tag.vue` y cambio de estado del pedido. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Santiago Atanacio, Jairo Mathias | Done |
-| **US09** | Visualizar variables de proceso | TK-29 | IoT Sensor Simulator | Alcance: `iot-sensor-simulator.js` con lecturas alrededor del centro del rango y probabilidad de anomalía. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Fernandez Seer, Mario Alonso | Done |
-| **US09** | Visualizar variables de proceso | TK-30 | Sensor Reading Domain & Monitoring View | Alcance: `sensor-reading.entity.js`, `sensor-reading.assembler.js` y acceso en `production-api.js`; `monitoring-dashboard.vue` y `variable-card.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 8 | Fernandez Seer, Mario Alonso | Done |
-| **US10** | Configurar rango normal de una variable | TK-31 | Variable Range Dialog | Alcance: `variable-range-dialog.vue` para configurar el mínimo y el máximo. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Fernandez Seer, Mario Alonso | Done |
-| **US10** | Configurar rango normal de una variable | TK-32 | Range Validation Rules | Alcance: `process-variable.entity.js` con la validación del rango. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Fernandez Seer, Mario Alonso | Done |
-| **US11** | Recibir notificación de condición anómala | TK-33 | Reading Evaluation Against Range | Alcance: Comparación de cada lectura contra el rango de la variable. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Fernandez Seer, Mario Alonso | Done |
-| **US11** | Recibir notificación de condición anómala | TK-34 | Anomaly Alert Generation | Alcance: Generación de la alerta hacia el contexto Alerts & Notifications. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Fernandez Seer, Mario Alonso | Done |
-| **US44** | Ver la tendencia de una variable | TK-35 | Readings Chart Component | Alcance: `readings-chart.vue` con Chart.js. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Fernandez Seer, Mario Alonso | Done |
-| **US44** | Ver la tendencia de una variable | TK-36 | Range Lines on Chart | Alcance: Líneas del mínimo y el máximo configurados en el gráfico. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Fernandez Seer, Mario Alonso | Done |
-| **US50** | Generar lista de compra para reposición | TK-37 | Replenishment Order Domain & API | Alcance: `replenishment-order.entity.js`, `replenishment-order.assembler.js` y acceso en `orders-api.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Condor Sandoval, Jean Pierre | Done |
-| **US50** | Generar lista de compra para reposición | TK-38 | Replenishment Orders View & Suggestions | Alcance: `replenishment-orders.vue` y `replenishment-form-dialog.vue` con las sugerencias de compra. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Condor Sandoval, Jean Pierre | Done |
-| **US20** | Ver estimación de reposición | TK-39 | Replenishment Estimate Domain & Calculation | Alcance: `replenishment-estimate.entity.js` con fecha estimada, consumo promedio y cantidad sugerida; Cálculo con el consumo de los últimos 30 días en `analytics.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 8 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US20** | Ver estimación de reposición | TK-40 | Estimate Card in Product Detail | Alcance: `replenishment-estimate-card.vue` en la ficha del producto. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US51** | Ver productos con riesgo de agotamiento | TK-41 | At-Risk Products Logic | Alcance: Selección de productos con riesgo de agotamiento en `analytics.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US51** | Ver productos con riesgo de agotamiento | TK-42 | Priority Replenishment List View | Alcance: `priority-replenishment.vue` con la lista ordenada por urgencia. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US21** | Ver indicadores históricos | TK-43 | Historical Indicator Domain | Alcance: `historical-indicator.entity.js` y `analytics-record.assembler.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US21** | Ver indicadores históricos | TK-44 | Indicators View with Period Selector | Alcance: `historical-indicators.vue` con el selector de periodo. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US21** | Ver indicadores históricos | TK-45 | Indicator Charts | Alcance: Gráficos de stock, entradas contra salidas y ventas con `trend-chart.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US03** | Recibir aviso de fin de periodo de prueba | TK-46 | Trial Banner Component | Alcance: Componente `trial-banner.vue` con los días restantes de prueba y el acceso a los planes. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Condor Sandoval, Jean Pierre | Done |
-| **US03** | Recibir aviso de fin de periodo de prueba | TK-47 | Trial Period Logic | Alcance: `trial-period.entity.js` y cálculo de los días restantes en `billing.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Condor Sandoval, Jean Pierre | Done |
-| **US54** | Consultar mi plan y estado de suscripción | TK-48 | Subscription Entity & API | Alcance: `subscription.entity.js`, `subscription.assembler.js` y consulta de la suscripción en `billing-api.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Condor Sandoval, Jean Pierre | Done |
-| **US54** | Consultar mi plan y estado de suscripción | TK-49 | Access Status Panel | Alcance: Tarjeta con el estado de acceso, el plan y la fecha de renovación en `subscription-plans.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Condor Sandoval, Jean Pierre | Done |
-| **US40** | Contratar un plan de suscripción | TK-50 | Plan Catalog & Plan Cards | Alcance: `plan.entity.js`, `plan.assembler.js` y `plan-card.vue` con los tres planes. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Condor Sandoval, Jean Pierre | Done |
-| **US40** | Contratar un plan de suscripción | TK-51 | Checkout Flow with Payment Gateway (Test Mode) | Alcance: Inicio del pago con la pasarela en modo de pruebas y orquestación en `billing.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 8 | Condor Sandoval, Jean Pierre | Done |
-| **US40** | Contratar un plan de suscripción | TK-52 | Checkout Result Views | Alcance: `checkout-success.vue` y `checkout-cancelled.vue` para el resultado del pago. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Condor Sandoval, Jean Pierre | Done |
-| **US40** | Contratar un plan de suscripción | TK-53 | Payment History | Alcance: `payment.entity.js`, `payment.assembler.js` y `payment-history.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Condor Sandoval, Jean Pierre | Done |
-| **US46** | Consultar el historial de movimientos de un producto | TK-54 | Product Detail View | Alcance: `product-detail.vue` con los datos del producto. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US46** | Consultar el historial de movimientos de un producto | TK-55 | Movement History Table | Alcance: Tabla paginada con el historial de movimientos del producto. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US47** | Ajustar el stock tras un conteo físico | TK-56 | Adjustment Movement Type | Alcance: Tipo de movimiento `ADJUSTMENT` en el modelo de dominio. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US47** | Ajustar el stock tras un conteo físico | TK-57 | Adjustment Form | Alcance: Cantidad contada y motivo del ajuste en `stock-movement-dialog.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US48** | Filtrar alertas por tipo y estado | TK-58 | Alert Type Filter | Alcance: Filtro de alertas por tipo (producción o inventario). Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US48** | Filtrar alertas por tipo y estado | TK-59 | Alert Status Filter | Alcance: Filtro de alertas por estado (pendientes, atendidas o todas). Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
-| **US49** | Editar los datos de un cliente | TK-60 | Customer Edit Mode | Alcance: Modo de edición en `customer-form-dialog.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Santiago Atanacio, Jairo Mathias | Done |
-| **US49** | Editar los datos de un cliente | TK-61 | Update Customer Request | Alcance: Actualización del cliente en `orders-api.js` y `orders.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Santiago Atanacio, Jairo Mathias | Done |
+| **US04** | View the production dashboard | TK-01 | Producer Dashboard View & KPI Indicators | Alcance: `dashboard.vue` y `producer-dashboard.vue` con la distribución de bloques; `kpi-card.vue` y cálculo de los indicadores en `analytics.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US04** | View the production dashboard | TK-02 | Recent Activity Feed & Volume Chart | Alcance: `recent-activity.vue` y gráfico de volumen por lote. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US05** | View the commercial dashboard | TK-03 | Retailer Dashboard View & Indicators | Alcance: `retailer-dashboard.vue` con la distribución de bloques; Indicadores de ventas, pedidos abiertos, stock bajo y productos en `analytics.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US05** | View the commercial dashboard | TK-04 | Recent Orders Table & Inventory Movement Chart | Alcance: Tabla de pedidos recientes y gráfico de movimiento de inventario. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US12** | Register a product | TK-05 | Product Domain & Inventory API | Alcance: `product.entity.js`, `product.assembler.js` y registro de productos en `inventory-api.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US12** | Register a product | TK-06 | Product Form Dialog & Validation | Alcance: `product-form-dialog.vue` con validación de campos obligatorios. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US13** | Register an inventory movement | TK-07 | Stock Movement Domain & Update Rules | Alcance: `stock-movement.entity.js`, `register-stock-movement.command.js` y `stock-movement.assembler.js`; Regla de salida mayor al stock y actualización en `inventory.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US13** | Register an inventory movement | TK-08 | Stock Movement Dialog | Alcance: `stock-movement-dialog.vue` para entradas y salidas. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US14** | View available stock | TK-09 | Inventory Overview View | Alcance: `inventory-overview.vue` con la lista y los indicadores de inventario. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US14** | View available stock | TK-10 | Stock Status Tag & Filters | Alcance: `stock-status-tag.vue` y filtros por estado óptimo, bajo y crítico. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US15** | Configure the low-stock threshold | TK-11 | Threshold Dialog | Alcance: `threshold-dialog.vue` para configurar el umbral de stock bajo. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US15** | Configure the low-stock threshold | TK-12 | Threshold Validation & Persistence | Alcance: Validación del umbral y actualización del `stock-item` en `inventory.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US16** | View and attend alerts | TK-13 | Alert Domain & API | Alcance: `alert.entity.js`, `raise-alert.command.js`, `alert.assembler.js` y `alerts-api.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US16** | View and attend alerts | TK-14 | Alerts Inbox View & Mark as Attended | Alcance: `alerts-inbox.vue` y `alert-item.vue`; Acción de marcar una alerta como atendida en `alerts.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US06** | Register a production batch | TK-15 | Batch Domain & Registration Rules | Alcance: `production-batch.entity.js`, `register-batch.command.js` y `production-batch.assembler.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Fernandez Seer, Mario Alonso | Done |
+| **US06** | Register a production batch | TK-16 | Batch Form Dialog & Management View | Alcance: `batch-form-dialog.vue` con validación; `batch-management.vue` con el listado de lotes. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Fernandez Seer, Mario Alonso | Done |
+| **US07** | Update the status of a batch | TK-17 | Batch Stage Model & Transitions | Alcance: `batch-stage.js` con las etapas y las transiciones permitidas. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Fernandez Seer, Mario Alonso | Done |
+| **US07** | Update the status of a batch | TK-18 | Advance Stage Dialog & Stage Tag | Alcance: `advance-stage-dialog.vue` y `batch-stage-tag.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Fernandez Seer, Mario Alonso | Done |
+| **US08** | View the history of a batch | TK-19 | Batch Detail View | Alcance: `batch-detail.vue` con el resumen del lote. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Fernandez Seer, Mario Alonso | Done |
+| **US08** | View the history of a batch | TK-20 | Stage Timeline & Traceability | Alcance: Línea de tiempo con la trazabilidad de las etapas del lote. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Fernandez Seer, Mario Alonso | Done |
+| **US43** | Register the bottling of a batch | TK-21 | Bottling Dialog | Alcance: Registro de la cantidad embotellada y del producto vinculado en `advance-stage-dialog.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Fernandez Seer, Mario Alonso | Done |
+| **US43** | Register the bottling of a batch | TK-22 | Add Stock on Bottling | Alcance: Suma de las botellas al stock del producto vinculado. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Fernandez Seer, Mario Alonso | Done |
+| **US17** | Register a customer | TK-23 | Customer Domain & API | Alcance: `customer.entity.js`, `customer.assembler.js` y registro de clientes en `orders-api.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Santiago Atanacio, Jairo Mathias | Done |
+| **US17** | Register a customer | TK-24 | Customers View & Form | Alcance: `customers-list.vue` y `customer-form-dialog.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Santiago Atanacio, Jairo Mathias | Done |
+| **US18** | Register an order | TK-25 | Order Domain & Stock Discount | Alcance: `order.entity.js`, `order-line.js` y `order.assembler.js`; Descuento del stock de cada línea al registrar el pedido. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Santiago Atanacio, Jairo Mathias | Done |
+| **US18** | Register an order | TK-26 | Order Form Dialog with Product Lines | Alcance: `order-form-dialog.vue` con líneas de producto. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Santiago Atanacio, Jairo Mathias | Done |
+| **US19** | View the order history | TK-27 | Orders List View & Search | Alcance: `orders-list.vue` con la búsqueda por código o cliente. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Santiago Atanacio, Jairo Mathias | Done |
+| **US19** | View the order history | TK-28 | Order Status Actions | Alcance: `order-status-tag.vue` y cambio de estado del pedido. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Santiago Atanacio, Jairo Mathias | Done |
+| **US09** | View process variables | TK-29 | IoT Sensor Simulator | Alcance: `iot-sensor-simulator.js` con lecturas alrededor del centro del rango y probabilidad de anomalía. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Fernandez Seer, Mario Alonso | Done |
+| **US09** | View process variables | TK-30 | Sensor Reading Domain & Monitoring View | Alcance: `sensor-reading.entity.js`, `sensor-reading.assembler.js` y acceso en `production-api.js`; `monitoring-dashboard.vue` y `variable-card.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 8 | Fernandez Seer, Mario Alonso | Done |
+| **US10** | Configure the normal range of a variable | TK-31 | Variable Range Dialog | Alcance: `variable-range-dialog.vue` para configurar el mínimo y el máximo. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Fernandez Seer, Mario Alonso | Done |
+| **US10** | Configure the normal range of a variable | TK-32 | Range Validation Rules | Alcance: `process-variable.entity.js` con la validación del rango. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Fernandez Seer, Mario Alonso | Done |
+| **US11** | Receive an abnormal-condition notification | TK-33 | Reading Evaluation Against Range | Alcance: Comparación de cada lectura contra el rango de la variable. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Fernandez Seer, Mario Alonso | Done |
+| **US11** | Receive an abnormal-condition notification | TK-34 | Anomaly Alert Generation | Alcance: Generación de la alerta hacia el contexto Alerts & Notifications. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Fernandez Seer, Mario Alonso | Done |
+| **US44** | View the trend of a variable | TK-35 | Readings Chart Component | Alcance: `readings-chart.vue` con Chart.js. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Fernandez Seer, Mario Alonso | Done |
+| **US44** | View the trend of a variable | TK-36 | Range Lines on Chart | Alcance: Líneas del mínimo y el máximo configurados en el gráfico. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Fernandez Seer, Mario Alonso | Done |
+| **US50** | Generate a purchase list for replenishment | TK-37 | Replenishment Order Domain & API | Alcance: `replenishment-order.entity.js`, `replenishment-order.assembler.js` y acceso en `orders-api.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Condor Sandoval, Jean Pierre | Done |
+| **US50** | Generate a purchase list for replenishment | TK-38 | Replenishment Orders View & Suggestions | Alcance: `replenishment-orders.vue` y `replenishment-form-dialog.vue` con las sugerencias de compra. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Condor Sandoval, Jean Pierre | Done |
+| **US20** | View the replenishment estimate | TK-39 | Replenishment Estimate Domain & Calculation | Alcance: `replenishment-estimate.entity.js` con fecha estimada, consumo promedio y cantidad sugerida; Cálculo con el consumo de los últimos 30 días en `analytics.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 8 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US20** | View the replenishment estimate | TK-40 | Estimate Card in Product Detail | Alcance: `replenishment-estimate-card.vue` en la ficha del producto. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US51** | View products at risk of running out | TK-41 | At-Risk Products Logic | Alcance: Selección de productos con riesgo de agotamiento en `analytics.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US51** | View products at risk of running out | TK-42 | Priority Replenishment List View | Alcance: `priority-replenishment.vue` con la lista ordenada por urgencia. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US21** | View historical indicators | TK-43 | Historical Indicator Domain | Alcance: `historical-indicator.entity.js` y `analytics-record.assembler.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US21** | View historical indicators | TK-44 | Indicators View with Period Selector | Alcance: `historical-indicators.vue` con el selector de periodo. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US21** | View historical indicators | TK-45 | Indicator Charts | Alcance: Gráficos de stock, entradas contra salidas y ventas con `trend-chart.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 6 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US03** | Receive a trial-ending notice | TK-46 | Trial Banner Component | Alcance: Componente `trial-banner.vue` con los días restantes de prueba y el acceso a los planes. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Condor Sandoval, Jean Pierre | Done |
+| **US03** | Receive a trial-ending notice | TK-47 | Trial Period Logic | Alcance: `trial-period.entity.js` y cálculo de los días restantes en `billing.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Condor Sandoval, Jean Pierre | Done |
+| **US54** | View my plan and subscription status | TK-48 | Subscription Entity & API | Alcance: `subscription.entity.js`, `subscription.assembler.js` y consulta de la suscripción en `billing-api.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Condor Sandoval, Jean Pierre | Done |
+| **US54** | View my plan and subscription status | TK-49 | Access Status Panel | Alcance: Tarjeta con el estado de acceso, el plan y la fecha de renovación en `subscription-plans.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Condor Sandoval, Jean Pierre | Done |
+| **US40** | Subscribe to a plan | TK-50 | Plan Catalog & Plan Cards | Alcance: `plan.entity.js`, `plan.assembler.js` y `plan-card.vue` con los tres planes. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Condor Sandoval, Jean Pierre | Done |
+| **US40** | Subscribe to a plan | TK-51 | Checkout Flow with Payment Gateway (Test Mode) | Alcance: Inicio del pago con la pasarela en modo de pruebas y orquestación en `billing.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 8 | Condor Sandoval, Jean Pierre | Done |
+| **US40** | Subscribe to a plan | TK-52 | Checkout Result Views | Alcance: `checkout-success.vue` y `checkout-cancelled.vue` para el resultado del pago. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Condor Sandoval, Jean Pierre | Done |
+| **US40** | Subscribe to a plan | TK-53 | Payment History | Alcance: `payment.entity.js`, `payment.assembler.js` y `payment-history.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Condor Sandoval, Jean Pierre | Done |
+| **US46** | View the movement history of a product | TK-54 | Product Detail View | Alcance: `product-detail.vue` con los datos del producto. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US46** | View the movement history of a product | TK-55 | Movement History Table | Alcance: Tabla paginada con el historial de movimientos del producto. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US47** | Adjust the stock after a physical count | TK-56 | Adjustment Movement Type | Alcance: Tipo de movimiento `ADJUSTMENT` en el modelo de dominio. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US47** | Adjust the stock after a physical count | TK-57 | Adjustment Form | Alcance: Cantidad contada y motivo del ajuste en `stock-movement-dialog.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 5 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US48** | Filter alerts by type and status | TK-58 | Alert Type Filter | Alcance: Filtro de alertas por tipo (producción o inventario). Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US48** | Filter alerts by type and status | TK-59 | Alert Status Filter | Alcance: Filtro de alertas por estado (pendientes, atendidas o todas). Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Almandroz Carbajal, Pierina Marysabel | Done |
+| **US49** | Edit the data of a customer | TK-60 | Customer Edit Mode | Alcance: Modo de edición en `customer-form-dialog.vue`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Santiago Atanacio, Jairo Mathias | Done |
+| **US49** | Edit the data of a customer | TK-61 | Update Customer Request | Alcance: Actualización del cliente en `orders-api.js` y `orders.store.js`. Incluye la revisión del código y la verificación funcional contra los criterios de aceptación. | 4 | Santiago Atanacio, Jairo Mathias | Done |
 | — | Tarea técnica transversal | TK-62 | Shared Kernel | `BaseApi`, `BaseEndpoint`, `BaseAssembler`, `error.interceptor`, `Money` y `DateTime`. Incluye la revisión del código y la verificación funcional. | 6 | Santiago Atanacio, Jairo Mathias | Done |
 | — | Tarea técnica transversal | TK-63 | Shared Layout & App Bootstrap | Layout, barra superior, navegación lateral, tarjeta KPI, estado vacío y página 404; `main.js`, `app.vue`, `router.js` y `pinia.js`. Incluye la revisión del código y la verificación funcional. | 6 | Santiago Atanacio, Jairo Mathias | Done |
 | — | Tarea técnica transversal | TK-64 | Fake API | Fake API con json-server (`db.json`, `routes.json`, `start.sh`) y su publicación para producción. Incluye la revisión del código y la verificación funcional. | 5 | Santiago Atanacio, Jairo Mathias | Done |
@@ -141,11 +141,11 @@ El Sprint Backlog 2 contiene las historias de interfaz de seis *bounded contexts
 ##### 5.2.2.4. Development Evidence for Sprint Review
 
 
-Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-webapp) la aplicación web con Vue 3 (Composition API) y Vite, PrimeVue para los componentes de interfaz, Pinia para el estado, Vue Router, vue-i18n y Chart.js para los gráficos. Cada *bounded context* se organiza en las capas `domain`, `infrastructure`, `application` y `presentation`, y el repositorio sigue el flujo de ramas `main`, `develop` y `feature/*` descrito en la sección 5.1.2. La tabla reúne los commits únicos visibles en las ramas del repositorio al 2026-10-05, en orden cronológico; cuando un commit aparece en varias ramas por compartir historial, se registra una sola vez, en la rama más antigua que lo contiene.
+Durante el Sprint 2 se implementó en el repositorio destilatech-webapp (<https://github.com/upc-pre-202620-1ASI0730-2620-8084-desti/destilatech-webapp>) la aplicación web con Vue 3 (Composition API) y Vite, PrimeVue para los componentes de interfaz, Pinia para el estado, Vue Router, vue-i18n y Chart.js para los gráficos. Cada *bounded context* se organiza en las capas `domain`, `infrastructure`, `application` y `presentation`, y el repositorio sigue el flujo de ramas `main`, `develop` y `feature/*` descrito en la sección 5.1.2. La tabla reúne los commits únicos visibles en las ramas del repositorio al 2026-10-05, en orden cronológico; cuando un commit aparece en varias ramas por compartir historial, se registra una sola vez, en la rama más antigua que lo contiene.
 
 **Tabla 20**
 
-*Commits del repositorio de la aplicación web*
+*Commits del repositorio de la web app*
 
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
@@ -343,7 +343,7 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 
 **Historial de commits por rama.** Las capturas siguientes muestran, para cada rama, los commits más recientes registrados en GitHub, y la última muestra las ramas del repositorio.
 
-**Figura 137**
+**Figura 142**
 
 *Historial de commits de la rama feature/alerts-notifications*
 
@@ -354,7 +354,7 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 *Descripción.* Página «Commits» del repositorio destilatech-webapp filtrada por la rama `feature/alerts-notifications`. Commits de `pierinaaa29` con la entidad, el comando, el *assembler*, la API, los componentes y la bandeja de alertas, y la tienda `alerts.store.js`.
 
 
-**Figura 138**
+**Figura 143**
 
 *Historial de commits de la rama feature/analytics-estimations*
 
@@ -365,7 +365,7 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 *Descripción.* Página «Commits» del repositorio destilatech-webapp filtrada por la rama `feature/analytics-estimations`. Commits de `pierinaaa29` con la tienda de analíticas, los dashboards del productor y del comercializador, el gráfico de tendencia, las tarjetas de estimación y los indicadores históricos.
 
 
-**Figura 139**
+**Figura 144**
 
 *Historial de commits de la rama feature/billing*
 
@@ -376,7 +376,7 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 *Descripción.* Página «Commits» del repositorio destilatech-webapp filtrada por la rama `feature/billing`. Commits de `jeanpcs` con la tienda de facturación, las rutas, la vista de planes, las vistas de resultado del pago, el aviso de prueba, la tarjeta de plan, el historial de pagos y los *assemblers*.
 
 
-**Figura 140**
+**Figura 145**
 
 *Historial de commits de la rama feature/fake-api*
 
@@ -387,7 +387,7 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 *Descripción.* Página «Commits» del repositorio destilatech-webapp filtrada por la rama `feature/fake-api`. Commits de `Msa-ware` con el Fake API con Beeceptor, la licencia de PrimeUI en el entorno de desarrollo, `start.sh`, `routes.json` y `db.json`.
 
 
-**Figura 141**
+**Figura 146**
 
 *Historial de commits de la rama feature/iam*
 
@@ -398,7 +398,7 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 *Descripción.* Página «Commits» del repositorio destilatech-webapp filtrada por la rama `feature/iam`. Commits de `jeanpcs` con la tienda, las rutas, las vistas de registro e inicio de sesión, el perfil, el menú de usuario, el panel de autenticación, el guardián de rutas, el interceptor y la API de IAM.
 
 
-**Figura 142**
+**Figura 147**
 
 *Historial de commits de la rama feature/inventory-stock*
 
@@ -409,7 +409,7 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 *Descripción.* Página «Commits» del repositorio destilatech-webapp filtrada por la rama `feature/inventory-stock`. Commits de `pierinaaa29` con la tienda de inventario, las rutas, la ficha del producto, la vista de inventario, los diálogos de umbral, movimiento y producto, y las etiquetas de estado de stock.
 
 
-**Figura 143**
+**Figura 148**
 
 *Historial de commits de la rama feature/locales*
 
@@ -420,7 +420,7 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 *Descripción.* Página «Commits» del repositorio destilatech-webapp filtrada por la rama `feature/locales`. Commits de `Msa-ware` con los catálogos `locales/es.json` y `locales/en.json`, seguidos de los commits de pedidos y reposición de la rama anterior.
 
 
-**Figura 144**
+**Figura 149**
 
 *Historial de commits de la rama feature/orders-replenishment*
 
@@ -431,7 +431,7 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 *Descripción.* Página «Commits» del repositorio destilatech-webapp filtrada por la rama `feature/orders-replenishment`. Commits de `jeanpcs` y `Msa-ware` con la tienda de pedidos, las rutas, las vistas de reposición, pedidos y clientes, y los diálogos de cliente, pedido y reposición.
 
 
-**Figura 145**
+**Figura 150**
 
 *Historial de commits de la rama feature/production-monitoring*
 
@@ -442,7 +442,7 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 *Descripción.* Página «Commits» del repositorio destilatech-webapp filtrada por la rama `feature/production-monitoring`. Commits de `MrBaru` con la tienda de producción, las rutas, el dashboard de monitoreo, la gestión y el detalle de lotes, los diálogos de rango y de lote, las tarjetas de variable y el gráfico de lecturas.
 
 
-**Figura 146**
+**Figura 151**
 
 *Historial de commits de la rama feature/shared*
 
@@ -453,7 +453,7 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 *Descripción.* Página «Commits» del repositorio destilatech-webapp filtrada por la rama `feature/shared`. Commits de `Msa-ware` con la página 404, la barra superior, la navegación lateral, el encabezado de página, el layout, el selector de idioma, la tarjeta KPI, el pie de página y los estilos.
 
 
-**Figura 147**
+**Figura 152**
 
 *Historial de commits de la rama develop*
 
@@ -464,9 +464,9 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 *Descripción.* Página «Commits» del repositorio destilatech-webapp filtrada por la rama `develop`. Commits de `Msa-ware` con la actualización del README, el enrutador, la tienda y la API de IAM, la corrección de `package.json`, la internacionalización, `main.js`, `app.vue` y `.gitattributes`.
 
 
-**Figura 148**
+**Figura 153**
 
-*Ramas del repositorio de la aplicación web*
+*Ramas del repositorio de la web app*
 
 <p align="center"><img src="assets/commits/webapp-ramas.png" alt="Ramas del repositorio de la aplicación web" width="300"></p>
 
@@ -478,9 +478,9 @@ Durante el Sprint 2 se implementó en el repositorio [destilatech-webapp](https:
 
 El logro del Sprint 2 es la primera versión de la aplicación web, que está publicada en Firebase Hosting, consume el Fake API (`json-server`) publicado en Render (y también puede ejecutarse de forma local) y ofrece dos perfiles de demostración: productor (lotes, monitoreo IoT simulado, inventario y pedidos) y comercializador (inventario, pedidos y reposición). Como el contexto IAM no forma parte del sprint, no hay inicio de sesión: el perfil se cambia con los botones Productor / Comercializador de la barra superior y la aplicación recuerda el perfil elegido. Las pantallas siguientes, con la interfaz en inglés, recorren los flujos principales de cada perfil. La aplicación está disponible en español e inglés.
 
-**Video de navegación:** [Ver video][video-sprint-2]
+**Video de navegación:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317807_upc_edu_pe/IQBZP-iiEeF3T7LrCHYj5VQeAQu02ddGx_B0ODeAi1-2X4Y?e=wlCwUT>
 
-**Figura 149**
+**Figura 154**
 
 *Dashboard del productor*
 
@@ -491,7 +491,7 @@ El logro del Sprint 2 es la primera versión de la aplicación web, que está pu
 *Descripción.* Dashboard del productor (`/dashboard`, historia US04) con indicadores de lotes activos, inventario, alertas y pedidos, un gráfico del volumen por lote activo, la actividad reciente, las alertas pendientes y los productos de reposición prioritaria.
 
 
-**Figura 150**
+**Figura 155**
 
 *Monitoreo IoT de la producción*
 
@@ -502,7 +502,7 @@ El logro del Sprint 2 es la primera versión de la aplicación web, que está pu
 *Descripción.* Vista de monitoreo (`/production/monitoring`, historias US09 y US44) con la selección del lote, las variables de proceso (temperatura, pH, humedad y densidad) y el gráfico de lecturas recientes generadas por el simulador IoT; las lecturas fuera del rango normal se señalan como anomalías (US11).
 
 
-**Figura 151**
+**Figura 156**
 
 *Gestión de lotes de producción*
 
@@ -513,7 +513,7 @@ El logro del Sprint 2 es la primera versión de la aplicación web, que está pu
 *Descripción.* Listado de lotes (`/production/batches`, historias US06 y US07) con la etapa de cada lote, el registro de un lote nuevo y el avance de etapa.
 
 
-**Figura 152**
+**Figura 157**
 
 *Detalle y trazabilidad de un lote*
 
@@ -525,7 +525,7 @@ El logro del Sprint 2 es la primera versión de la aplicación web, que está pu
 
 
 
-**Figura 153**
+**Figura 158**
 
 *Inventario*
 
@@ -536,7 +536,7 @@ El logro del Sprint 2 es la primera versión de la aplicación web, que está pu
 *Descripción.* Vista de inventario (`/inventory`, historias US12, US14 y US15) con las unidades y el valor del inventario, el stock por producto, su estado (óptimo, bajo o crítico) y el acceso a la configuración del umbral de stock bajo.
 
 
-**Figura 154**
+**Figura 159**
 
 *Ficha de producto con estimación de reposición*
 
@@ -547,7 +547,7 @@ El logro del Sprint 2 es la primera versión de la aplicación web, que está pu
 *Descripción.* Ficha del producto (`/inventory/products/:id`, historias US13, US20, US46 y US47) con el historial de movimientos, el registro de movimientos y ajustes, y la estimación de reposición.
 
 
-**Figura 155**
+**Figura 160**
 
 *Pedidos y clientes*
 
@@ -558,7 +558,7 @@ El logro del Sprint 2 es la primera versión de la aplicación web, que está pu
 *Descripción.* Vista de pedidos (`/orders`, historias US18 y US19) y de clientes (`/orders/customers`, historias US17 y US49) con sus formularios y el estado de cada pedido.
 
 
-**Figura 156**
+**Figura 161**
 
 *Reposición a proveedores*
 
@@ -570,7 +570,7 @@ El logro del Sprint 2 es la primera versión de la aplicación web, que está pu
 
 
 
-**Figura 157**
+**Figura 162**
 
 *Centro de alertas*
 
@@ -581,7 +581,7 @@ El logro del Sprint 2 es la primera versión de la aplicación web, que está pu
 *Descripción.* Centro de alertas (`/alerts`, historias US16 y US48) con alertas por anomalía y por stock bajo, y filtros por tipo y estado.
 
 
-**Figura 158**
+**Figura 163**
 
 *Planes y suscripción*
 
@@ -592,7 +592,7 @@ El logro del Sprint 2 es la primera versión de la aplicación web, que está pu
 *Descripción.* Vista de planes (`/billing/plans`, historias US03, US40 y US54) con el estado de acceso, los planes Básico (S/ 60), Profesional (S/ 110) y Empresarial (S/ 200) por mes y el historial de pagos.
 
 
-**Figura 159**
+**Figura 164**
 
 *Dashboard del comercializador*
 
@@ -603,7 +603,7 @@ El logro del Sprint 2 es la primera versión de la aplicación web, que está pu
 *Descripción.* Dashboard del comercializador (`/dashboard`, historia US05) con indicadores de ventas, pedidos abiertos, stock bajo y productos, el gráfico de movimiento de inventario, los productos de reposición prioritaria y los pedidos recientes.
 
 
-**Figura 160**
+**Figura 165**
 
 *Indicadores históricos*
 
@@ -617,14 +617,14 @@ El logro del Sprint 2 es la primera versión de la aplicación web, que está pu
 
 En el Sprint 2 no se implementaron servicios web propios: la aplicación consume un **Fake API** con `json-server`, que se ejecuta de forma local en desarrollo y se publica en Render como servicio web (`destilatech-api`) para la compilación de producción. En ambos casos los recursos se exponen con el prefijo `/api/v1`, que `routes.json` agrega a cada colección de `db.json`. La API real en ASP.NET Core y su documentación OpenAPI corresponden al sprint del *backend*; los endpoints previstos están especificados como historias técnicas en el capítulo III (épica EP10).
 
-**URL base en desarrollo:** `http://localhost:3000/api/v1`. **URL base en producción:** `https://destilatech-api.onrender.com/api/v1` (por ejemplo, `https://destilatech-api.onrender.com/api/v1/plans`). El servicio de Render usa una instancia gratuita, que se suspende tras un periodo de inactividad y puede demorar la primera solicitud (Figura 167).
+**URL base en desarrollo:** <http://localhost:3000/api/v1>. **URL base en producción:** <https://destilatech-api.onrender.com/api/v1> (por ejemplo, <https://destilatech-api.onrender.com/api/v1/plans>). El servicio de Render usa una instancia gratuita, que se suspende tras un periodo de inactividad y puede demorar la primera solicitud (Figura 172).
 
 **Tabla 21**
 
-*Recursos del Fake API utilizados por la aplicación web*
+*Recursos del Fake API utilizados por la web app*
 
 
-| Bounded Context | Recurso | Endpoint | Registros en `db.json` |
+| Bounded Context | Recurso | Endpoint | Records in `db.json` |
 | :---------- | :---------- | :---------- | :----------: |
 | Shared Kernel | Usuarios (perfil activo, sin autenticación) | `/users` | 2 |
 | Billing | Planes | `/plans` | 3 |
@@ -651,15 +651,15 @@ La aplicación web se desplegó en **Firebase Hosting** y el Fake API en **Rende
 
 **Enlaces de producción:**
 
-- **Aplicación web (Firebase Hosting):** [https://destilatech-webapp.web.app](https://destilatech-webapp.web.app)
-- **Fake API (Render):** [https://destilatech-api.onrender.com/api/v1](https://destilatech-api.onrender.com/api/v1)
-- **Landing page (GitHub Pages):** [https://upc-pre-202620-1asi0730-2620-8084-desti.github.io/destilatech-website/](https://upc-pre-202620-1asi0730-2620-8084-desti.github.io/destilatech-website/)
+- **Aplicación web (Firebase Hosting):** <https://destilatech-webapp.web.app>
+- **Fake API (Render):** <https://destilatech-api.onrender.com/api/v1>
+- **Landing page (GitHub Pages):** <https://upc-pre-202620-1asi0730-2620-8084-desti.github.io/destilatech-website/>
 
-**Despliegue de la aplicación web en Firebase Hosting**
+**Despliegue de la web app en Firebase Hosting**
 
 **Paso 1. Creación del proyecto.** En la consola de Firebase se creó el proyecto `destilatech-webapp` con la cuenta del equipo, en el plan Spark (sin costo). No se registró ninguna aplicación (iOS, Android o web) porque Hosting no la requiere, y no se activó Firestore ni Functions.
 
-**Figura 161**
+**Figura 166**
 
 *Proyecto destilatech-webapp en la consola de Firebase*
 
@@ -671,7 +671,7 @@ La aplicación web se desplegó en **Firebase Hosting** y el Fake API en **Rende
 
 **Paso 2. Inicialización de Hosting.** Desde la carpeta del proyecto se ejecutaron `firebase login` y `firebase init`. Se eligió la función Hosting, se usó el proyecto existente, se indicó `dist` como directorio público y se aceptó la configuración de aplicación de una sola página (reescribir todas las URL a `/index.html`). No se activaron las compilaciones automáticas con GitHub ni se sobrescribió `dist/index.html`. El asistente generó `firebase.json` y `.firebaserc`.
 
-**Figura 162**
+**Figura 167**
 
 *Inicialización de Firebase Hosting con firebase init*
 
@@ -695,7 +695,7 @@ El archivo `firebase.json` resultante es el siguiente:
 
 **Paso 3. Publicación.** Con `dist/` generada por `npm run build`, la configuración se registró en el repositorio con el commit `chore(deploy): add Firebase Hosting configuration` en la rama `main` y se publicó con `npx firebase-tools deploy`. Firebase encontró 58 archivos en `dist`, los subió, finalizó la versión y completó el *release*.
 
-**Figura 163**
+**Figura 168**
 
 *Commit de la configuración y despliegue con firebase deploy*
 
@@ -703,11 +703,11 @@ El archivo `firebase.json` resultante es el siguiente:
 
 *Nota.* Captura de la terminal del IDE (2026).
 
-*Descripción.* Terminal con `git add`, `git commit` y `git push` de la configuración de Hosting hacia `main`, seguidos de `npx firebase-tools deploy`: 58 archivos en `dist`, subida completa, versión finalizada y *release* completo. La salida termina con la URL de la consola del proyecto y la Hosting URL `https://destilatech-webapp.web.app`.
+*Descripción.* Terminal con `git add`, `git commit` y `git push` de la configuración de Hosting hacia `main`, seguidos de `npx firebase-tools deploy`: 58 archivos en `dist`, subida completa, versión finalizada y *release* completo. La salida termina con la URL de la consola del proyecto y la Hosting URL <https://destilatech-webapp.web.app>.
 
 **Paso 4. Verificación en la consola.** El panel de Hosting muestra la versión actual (`98f9a8`, publicada el 05/10/2026 a las 8:01 p. m.), una versión anterior (`13fbe4`, de las 7:57 p. m.) y los dominios asignados por Firebase: `destilatech-webapp.web.app` y `destilatech-webapp.firebaseapp.com`.
 
-**Figura 164**
+**Figura 169**
 
 *Panel de Hosting en la consola de Firebase*
 
@@ -721,7 +721,7 @@ El archivo `firebase.json` resultante es el siguiente:
 
 **Paso 5. Creación del servicio web.** En Render se creó un *Web Service* con el nombre `destilatech-api`, conectado al repositorio `destilatech-webapp` de la organización del curso en GitHub, con entorno Node, la rama `develop`, la región Oregon y una instancia gratuita (0,1 CPU y 512 MB de RAM, USD 0 al mes).
 
-**Figura 165**
+**Figura 170**
 
 *Configuración del servicio web destilatech-api en Render*
 
@@ -733,7 +733,7 @@ El archivo `firebase.json` resultante es el siguiente:
 
 **Paso 6. Verificación del servicio.** El proyecto de Render muestra el servicio `destilatech-api` con estado *Deployed*, entorno Node y región Oregon. El panel de despliegues registra el primer despliegue, del commit `chore(config): point production API to json-server hosted on Render`, con estado *Live* y una duración de 34,3 segundos.
 
-**Figura 166**
+**Figura 171**
 
 *Servicio destilatech-api desplegado en Render*
 
@@ -743,7 +743,7 @@ El archivo `firebase.json` resultante es el siguiente:
 
 *Descripción.* Lista de recursos del entorno Production del proyecto «My project», con el servicio web `destilatech-api` en estado *Deployed*.
 
-**Figura 167**
+**Figura 172**
 
 *Despliegue del Fake API en Render*
 
@@ -751,17 +751,17 @@ El archivo `firebase.json` resultante es el siguiente:
 
 *Nota.* Captura de Render (2026).
 
-*Descripción.* Panel «Deploys» del servicio con su identificador, el repositorio y la rama `develop`, el commit `ed3b72a` con estado *Live* y la URL pública `https://destilatech-api.onrender.com`. El aviso morado indica que la instancia gratuita se suspende por inactividad y que las solicitudes pueden demorar 50 segundos o más.
+*Descripción.* Panel «Deploys» del servicio con su identificador, el repositorio y la rama `develop`, el commit `ed3b72a` con estado *Live* y la URL pública <https://destilatech-api.onrender.com>. El aviso morado indica que la instancia gratuita se suspende por inactividad y que las solicitudes pueden demorar 50 segundos o más.
 
-**Paso 7. Conexión de la aplicación con el Fake API.** La variable `VITE_DESTILATECH_API_URL` de `.env.production` apunta a `https://destilatech-api.onrender.com/api/v1`, de modo que la compilación de producción consume el servicio publicado en Render.
+**Paso 7. Conexión de la aplicación con el Fake API.** La variable `VITE_DESTILATECH_API_URL` de `.env.production` apunta a <https://destilatech-api.onrender.com/api/v1>, de modo que la compilación de producción consume el servicio publicado en Render.
 
 **Resultado**
 
 La aplicación está disponible en la URL pública de Firebase Hosting y carga sus datos desde el Fake API.
 
-**Figura 168**
+**Figura 173**
 
-*Aplicación web desplegada en Firebase Hosting*
+*Web app desplegada en Firebase Hosting*
 
 <p align="center"><img src="assets/webapp/despliegue-08-webapp-publicada.png" alt="Dashboard del productor en destilatech-webapp.web.app" width="800"></p>
 
@@ -782,10 +782,10 @@ El equipo repartió los módulos de la aplicación según la sección 5.2.2.3 y 
 
 **Tabla 22**
 
-*Commits del repositorio de la aplicación web por integrante*
+*Commits del repositorio de la web app por integrante*
 
 
-| Team Member (Last Name, First Name) | GitHub Username | Ramas con commits | Commits |
+| Team Member (Last Name, First Name) | GitHub Username | Branches with commits | Commits |
 | :---------- | :---------- | :------------------------ | :----------: |
 | Fernandez Seer, Mario Alonso | MrBaru | `feature/production-monitoring` (30) | 30 |
 | Santiago Atanacio, Jairo Mathias | Msa-ware | `main` (4), `feature/shared` (30), `feature/iam` (3), `feature/fake-api` (5), `feature/orders-replenishment` (22), `feature/locales` (2), `develop` (9) | 75 |

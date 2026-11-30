@@ -8,7 +8,7 @@ Una guía de estilo (*style guideline*) reúne las normas de diseño que se apli
 
 La identidad visual de Destilatech busca combinar la tradición artesanal del pisco con la precisión del monitoreo digital. El logotipo está formado por el nombre de la marca en tipografía sans-serif de trazo grueso y un ícono lineal de copa de destilado, con un punto ámbar en el borde que representa el dato o la medición. Los colores del logotipo —cobre oscuro sobre fondo crema— transmiten calidez y confianza, y el trazo simple facilita su uso en tamaños pequeños, como el favicon o el encabezado de la aplicación.
 
-**Figura 47**
+**Figura 52**
 
 *Logotipo de Destilatech*
 
@@ -29,7 +29,7 @@ La siguiente tabla resume las especificaciones tipográficas para escritorio. La
 
 *Especificaciones tipográficas de Destilatech para escritorio*
 
-| Elemento | Color del texto | Fondo | Fuente | Peso | Tamaño | Interlineado | Alineación |
+| Element | Text color | Background | Font | Weight | Size | Line spacing | Alignment |
 | :---------- | :---------- | :---------- | :---------- | :---------- | :---------- | :---------- | :---------- |
 | **H1** | #5c2b21 | Ninguno | Poppins | Bold (700) | 48 px | 1.2 | Izquierda |
 | **H2** | #5c2b21 | Ninguno | Poppins | SemiBold (600) | 36 px | 1.3 | Izquierda |
@@ -60,7 +60,7 @@ La paleta se definió a partir de los materiales y procesos del pisco: el cobre 
 | Success Green | #2f7a4f | `--color-success` | Estados normales o correctos. |
 | Warning Gold | #b8781f | `--color-warn` | Advertencias, como niveles bajos de stock. |
 
-**Figura 48**
+**Figura 53**
 
 *Paleta de colores de Destilatech*
 
@@ -109,7 +109,7 @@ Esta sección establece las reglas para pantallas menores a 768 px. Los valores 
 
 *Especificaciones tipográficas para móvil*
 
-| Elemento | Fuente | Peso | Tamaño | Interlineado |
+| Element | Font | Weight | Size | Line spacing |
 | :---------- | :---------- | :---------- | :---------- | :---------- |
 | H1 | Poppins | Bold (700) | 32 px | 1.2 |
 | H2 | Poppins | SemiBold (600) | 24 px | 1.3 |
