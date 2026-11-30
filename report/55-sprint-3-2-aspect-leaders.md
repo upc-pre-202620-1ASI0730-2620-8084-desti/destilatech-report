@@ -9,4 +9,4 @@ En el Sprint 3 los aspectos son los *bounded contexts* de la API más el *Shared
 | Almandroz Carbajal, Pierina Marysabel | pierinaaa29 | - | - | - | - | - | L | - | L | C | C |
 | Condor Sandoval, Jean Pierre | jeanpcs | - | L | L | - | - | - | - | - | C | C |
 
-**Leyenda:** L = Líder (*Leader*); C = Colaborador (*Collaborator*); - = sin participación registrada en el aspecto. En la aplicación web y en la landing page el líder es quien integró las ramas y publicó las versiones 2.0.0, 2.1.0 y 1.2.0, respectivamente; los colaboradores registraron commits en las ramas `feature/av2-improvements`, `feature/platform-integration` y `feature/project-structure`.
+**Leyenda:** L = Líder (*Leader*); C = Colaborador (*Collaborator*); - = sin participación registrada en el aspecto. En la web app y en el website el líder es quien integró las ramas y publicó las versiones 2.0.0, 2.1.0 y 1.2.0, respectivamente; los colaboradores registraron commits en las ramas `feature/av2-improvements`, `feature/platform-integration` y `feature/project-structure`.

@@ -4,7 +4,7 @@ El Sprint Backlog 3 contiene las 13 historias técnicas de la épica EP10 que la
 
 **Tablero del equipo en Trello:** <https://trello.com/b/11yAZnma/sprint-backlog-3-destilatech> (listas Goal, Stories, To-Do, In-Process, To-Review, To-Fix y Done)
 
-**Figura 168**
+**Figura 174**
 
 *Tablero del Sprint 3 en Trello*
 
@@ -87,4 +87,4 @@ El Sprint Backlog 3 contiene las 13 historias técnicas de la épica EP10 que la
 
 **Horas por integrante.** El Sprint Backlog suma 364 horas: Fernandez Seer, Mario Alonso, 109; Santiago Atanacio, Jairo Mathias, 94; Almandroz Carbajal, Pierina Marysabel, 91; Condor Sandoval, Jean Pierre, 70. Cada historia técnica se descompone en dos o más tareas de ingeniería de 4 a 8 horas que se asignan al responsable del *bounded context* correspondiente.
 
-**Observación.** La historia US26 (endpoint de autenticación, 3 SP) no forma parte de este sprint: la API todavía no autentica solicitudes y los endpoints reciben la cuenta mediante el parámetro `userId` o `accountId`. La historia vuelve al Product Backlog. La API todavía no cuenta con un proyecto de pruebas automatizadas; las verificaciones del sprint se hicieron desde Scalar.
+**Observación.** La historia US26 (endpoint de autenticación, 3 SP) no forma parte de este sprint: el platform todavía no autentica solicitudes y los endpoints reciben la cuenta mediante el parámetro `userId` o `accountId`. La historia vuelve al Product Backlog. El platform todavía no cuenta con un proyecto de pruebas automatizadas; las verificaciones del sprint se hicieron desde Scalar.
