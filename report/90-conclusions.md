@@ -9,7 +9,7 @@
 5. La landing page se publicó en GitHub Pages con sus siete secciones, lo que cumple el objetivo del Sprint 1 y deja un canal de presentación del producto a los prospectos. En el Sprint 2 la aplicación web se desplegó en Firebase Hosting y consume un Fake API publicado en Render, de modo que la primera versión puede revisarse desde una URL pública.
 6. En el Sprint 3 se construyó la primera versión de la RESTful API en ASP.NET Core con MySQL: siete *bounded contexts*, 49 endpoints documentados en Scalar, un servicio simulador de lecturas IoT y 13 de las 14 historias técnicas de la épica EP10. Cada contexto tuvo un líder y los 424 commits de la API siguen Conventional Commits, lo que cumple la recomendación del Sprint 2 y permite medir los aportes individuales.
 7. La API se desplegó en Render con su base de datos MySQL en Railway y la aplicación web 2.1.0, publicada en Firebase Hosting, la consume y paga la suscripción con Stripe Checkout en modo de prueba, además de la atención masiva de alertas y la exportación a CSV. En ese sprint la API todavía no autenticaba solicitudes (US26 volvió al Product Backlog) y carecía de pruebas automatizadas.
-8. En el Sprint 4 se implementó la autenticación en las tres partes del producto: la API 2.0.0 registra las cuentas con la contraseña cifrada, emite tokens JWT y exige el token en 49 de sus 52 operaciones (`401` sin token y `403` para los datos de otra cuenta); la aplicación web 3.0.0 incorpora el registro, el inicio y el cierre de sesión, las rutas protegidas y el aviso de los días de la prueba gratuita; y la landing page 4.0.0 lleva al visitante desde sus botones de prueba gratuita al registro. Con ello se completa el ciclo de acceso del producto y el período de prueba de 14 días de la propuesta de valor, y quedan pendientes la recuperación de la contraseña (US39) y la actualización de los datos del negocio (US41).
+8. En el Sprint 4 se implementó la autenticación en las tres partes del producto: el platform 2.0.0 registra las cuentas con la contraseña cifrada, emite tokens JWT y exige el token en 49 de sus 52 operaciones (`401` sin token y `403` para los datos de otra cuenta); la web app 3.0.0 incorpora el registro, el inicio y el cierre de sesión, las rutas protegidas y el aviso de los días de la prueba gratuita; y el website 4.0.0 lleva al visitante desde sus botones de prueba gratuita al registro. Con ello se completa el ciclo de acceso del producto y el período de prueba de 14 días de la propuesta de valor, y quedan pendientes la recuperación de la contraseña (US39) y la actualización de los datos del negocio (US41).
 
 **Recomendaciones**
 
@@ -47,7 +47,7 @@ El video About-the-Team resume el proceso de trabajo del equipo FuturosSeniors d
 | Enlace en Microsoft Stream | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418755_upc_edu_pe/IQCtZKxZW1N-R5tM5o5bXInSAcEr14D9nnV8576NdhseK2A?e=IZzn6x> |
 | Enlace en YouTube (no listado, el que se incrusta en la landing page) | <https://youtu.be/unnZ-w0I7SU> |
 
-**Figura 253**
+**Figura 265**
 
 *Cuadro representativo del video About-the-Team*
 
