@@ -56,7 +56,7 @@ El trabajo siguió el flujo GitFlow descrito en la sección 5.1.2: una rama `fea
 
 ### Evidencias de Colaboración (GitHub Insights)
 
-Las capturas se presentan por entrega: las del AV1 corresponden al avance del Sprint 1, las del TB1 al avance hasta el Sprint 2 y las del AV2 al avance hasta el Sprint 3.
+Las capturas se presentan por entrega: las del AV1 corresponden al avance del Sprint 1, las del TB1 al avance hasta el Sprint 2 las del AV2 al avance hasta el Sprint 3 y las del TB2 al avance hasta el Sprint 4.
 
 #### 1. Analíticas Globales del Equipo
 
@@ -92,10 +92,20 @@ Las capturas se presentan por entrega: las del AV1 corresponden al avance del Sp
 
 *Descripción.* Resumen de actividad del repositorio del informe en el mes previo al AV2, hasta el 12 de noviembre de 2026: periodo en que el informe se reorganizó como documentación como código (`feature/docs-as-code`) y se documentó el Sprint 3 (`feature/sprint-3`). Muestra las Pull Requests integradas y abiertas y los commits enviados a `main` y a todas las ramas por los cuatro integrantes.
 
+**Figura 4**
+
+*Pulse Insights del repositorio del informe (TB2)*
+
+<p align="center"><img src="../assets/commits/tb2-pulse.png" alt="Pulse Insights del repositorio del informe (TB2)" width="700"></p>
+
+*Nota.* Captura de GitHub (2026).
+
+*Descripción.* Resumen de actividad del repositorio del informe entre el 29 de octubre y el 29 de noviembre de 2026: 16 Pull Requests integradas, ninguna abierta y ninguna incidencia. Sin contar los *merges*, 4 autores enviaron 49 commits a `main` y 84 a todas las ramas; en `main` cambiaron 395 archivos, con 10 125 adiciones y 9012 eliminaciones. El periodo incluye las correcciones del docente al AV2, los enlaces visibles y la documentación del Sprint 4.
+
 
 **B. Contributors Insights (evolución de aportes)**
 
-**Figura 4**
+**Figura 5**
 
 *Contributors Insights del repositorio del informe (AV1)*
 
@@ -105,7 +115,7 @@ Las capturas se presentan por entrega: las del AV1 corresponden al avance del Sp
 
 *Descripción.* Aportes de los cinco integrantes al repositorio del informe entre el 31 de agosto y el 28 de septiembre de 2026, con pico de actividad en torno al 14 de septiembre. Msa-ware registra 77 commits (4,736 líneas añadidas y 506 eliminadas), pierinaaa29 25 (398 y 40), Jean-pcs 18 (1,198 y 2,444), MrBaru 8 (557 y 11) y midoan0805 7 (3,204 y 63).
 
-**Figura 5**
+**Figura 6**
 
 *Contributors Insights del repositorio del informe (TB1)*
 
@@ -115,7 +125,7 @@ Las capturas se presentan por entrega: las del AV1 corresponden al avance del Sp
 
 *Descripción.* Aportes al repositorio del informe en el último mes, hasta el 5 de octubre de 2026, con la mayor parte de la actividad en la semana del 14 de septiembre. La captura muestra a los cuatro primeros aportantes por número de commits: Msa-ware con 65 commits (4,197 líneas añadidas y 398 eliminadas), pierinaaa29 con 25 (398 y 40), Jean-pcs con 18 (1,198 y 2,444) y MrBaru con 7 (167 y 9).
 
-**Figura 6**
+**Figura 7**
 
 *Contributors Insights del repositorio del informe (AV2)*
 
@@ -124,6 +134,16 @@ Las capturas se presentan por entrega: las del AV1 corresponden al avance del Sp
 *Nota.* Captura de GitHub (2026).
 
 *Descripción.* Aportes de los cuatro integrantes al repositorio del informe hasta el 12 de noviembre de 2026, con la actividad concentrada en la reorganización del informe a fines de octubre y en la documentación del Sprint 3 en noviembre, donde cada integrante registró los commits de las secciones a su cargo.
+
+**Figura 8**
+
+*Contributors Insights del repositorio del informe (TB2)*
+
+<p align="center"><img src="../assets/commits/tb2-contributors.png" alt="Contributors Insights del repositorio del informe (TB2)" width="600"></p>
+
+*Nota.* Captura de GitHub (2026).
+
+*Descripción.* Aportes a la rama `main` del repositorio del informe, sin contar los *merges*, entre el 29 de agosto y el 21 de noviembre de 2026: Msa-ware con 141 commits (13 651 líneas añadidas y 15 211 eliminadas), pierinaaa29 con 42 (5090 y 176), MrBaru con 26 (1862 y 91), Jean-pcs con 21 (1203 y 2449) y jeanpcs con 17 (4971 y 60). Jean-pcs y jeanpcs son las dos cuentas de GitHub de Condor Sandoval, Jean Pierre, que las unificó durante el TB2; GitHub sigue mostrando por separado los commits anteriores a la unificación. Los commits del Sprint 4 están en `develop` y llegan a `main` con la versión del TB2.
 
 
 ---
@@ -134,7 +154,7 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 **Fernandez Seer, Mario Alonso**
 
-**Figura 7**
+**Figura 9**
 
 *Commits de Fernandez Seer, Mario Alonso (AV1)*
 
@@ -144,7 +164,7 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 *Descripción.* Historial de commits del 4 y el 16 de septiembre de 2026, con los mensajes «Updated team profiles and add startup overview (Chapter one)», «add segment 1 producer interview» (dos veces) y «Add files via upload».
 
-**Figura 8**
+**Figura 10**
 
 *Commits de Fernandez Seer, Mario Alonso (TB1)*
 
@@ -154,7 +174,7 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 *Descripción.* Historial de commits del 5 de octubre de 2026, con la creación y edición de la sección 5.2.2.5 (Execution Evidence), el cierre de la sección 5.2.2.4 (Development Evidence), la adición de figuras y la revisión de los enlaces de los videos en el README.
 
-**Figura 9**
+**Figura 11**
 
 *Commits de Fernandez Seer, Mario Alonso (AV2)*
 
@@ -164,10 +184,20 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 *Descripción.* Historial de commits de la rama `feature/sprint-3`, con la evidencia de ejecución (5.2.3.5) y la evidencia de despliegue (5.2.3.7) del Sprint 3, cada una con sus capturas, y las conclusiones y recomendaciones del AV2.
 
+**Figura 12**
+
+*Commits de Fernandez Seer, Mario Alonso (TB2)*
+
+<p align="center"><img src="../assets/commits/tb2-commits-mario.png" alt="Commits de Fernandez Seer, Mario Alonso (TB2)" width="600"></p>
+
+*Nota.* Captura de GitHub (2026).
+
+*Descripción.* Historial de commits de MrBaru en `develop` entre el 25 y el 28 de noviembre de 2026: los encabezados en inglés y los enlaces del diseño del producto, los enlaces de la validación, las conclusiones, la bibliografía y el Sprint 3, la evidencia de ejecución del Sprint 4, la actualización de la validación y de las conclusiones, la renumeración de las figuras y las capturas de Docker y de Render.
+
 
 **Santiago Atanacio, Jairo Mathias**
 
-**Figura 10**
+**Figura 13**
 
 *Commits de Santiago Atanacio, Jairo Mathias (AV1)*
 
@@ -177,7 +207,7 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 *Descripción.* Historial de commits del 15 y el 17 de septiembre de 2026, con mensajes sobre el Big Picture EventStorming, la descripción del Ubiquitous Language, actualizaciones del README y de la URL del video.
 
-**Figura 11**
+**Figura 14**
 
 *Commits de Santiago Atanacio, Jairo Mathias (TB1)*
 
@@ -187,7 +217,7 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 *Descripción.* Historial de commits del 5 de octubre de 2026, con el cierre de las secciones 5.2.2.6, 5.2.2.7 y 5.2.2.8, la integración de la rama `feature/sprint2` en `develop`, el retiro del Anexo B, la corrección del texto de planificación, la carga de archivos y la revisión de los detalles de despliegue y de las URL de la API en el README.
 
-**Figura 12**
+**Figura 15**
 
 *Commits de Santiago Atanacio, Jairo Mathias (AV2)*
 
@@ -197,10 +227,20 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 *Descripción.* Historial de commits de las ramas `feature/docs-as-code` y `feature/sprint-3`, con la división del informe en archivos por capítulo, el Sprint Planning 3 (5.2.3.1), la configuración de compilación con las secciones del Sprint 3, el registro de versiones, las analíticas de colaboración y el Student Outcome del AV2.
 
+**Figura 16**
+
+*Commits de Santiago Atanacio, Jairo Mathias (TB2)*
+
+<p align="center"><img src="../assets/commits/tb2-commits-jairo.png" alt="Commits de Santiago Atanacio, Jairo Mathias (TB2)" width="600"></p>
+
+*Nota.* Captura de GitHub (2026).
+
+*Descripción.* Historial de commits de Msa-ware en `develop` entre el 26 y el 28 de noviembre de 2026: los enlaces visibles de los repositorios, los despliegues y los videos, el Sprint Planning 4, la documentación de los servicios del Sprint 4, el registro de versiones y el Student Outcome del TB2, además de la integración de los Pull Requests #26 y #27.
+
 
 **Almandroz Carbajal, Pierina Marysabel**
 
-**Figura 13**
+**Figura 17**
 
 *Commits de Almandroz Carbajal, Pierina Marysabel (AV1)*
 
@@ -210,7 +250,7 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 *Descripción.* Historial de commits del 16 de septiembre de 2026, con los diagramas de clases de seis contextos del dominio, la introducción al diseño orientado a objetos y diagramas de Event Storming.
 
-**Figura 14**
+**Figura 18**
 
 *Commits de Almandroz Carbajal, Pierina Marysabel (TB1)*
 
@@ -220,7 +260,7 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 *Descripción.* Historial de commits del 5 de octubre de 2026, con la creación de la sección 5.2.2.4 (Development Evidence), las tablas del repositorio destilatech-webapp, las observaciones de los commits y la información e imágenes de la sección.
 
-**Figura 15**
+**Figura 19**
 
 *Commits de Almandroz Carbajal, Pierina Marysabel (AV2)*
 
@@ -230,10 +270,20 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 *Descripción.* Historial de commits de la rama `feature/sprint-3`, con la matriz de líderes y colaboradores (5.2.3.2), el Sprint Backlog 3 con la captura del tablero (5.2.3.3) y las analíticas de colaboración del Sprint 3 con sus capturas de GitHub Insights (5.2.3.8).
 
+**Figura 20**
+
+*Commits de Almandroz Carbajal, Pierina Marysabel (TB2)*
+
+<p align="center"><img src="../assets/commits/tb2-commits-pierina.png" alt="Commits de Almandroz Carbajal, Pierina Marysabel (TB2)" width="600"></p>
+
+*Nota.* Captura de GitHub (2026).
+
+*Descripción.* Historial de commits de pierinaaa29 en `develop` entre el 25 y el 28 de noviembre de 2026: los Sprint Goals y los backlogs de los Sprints 1 y 2 en inglés, la versión 1.5.9, los enlaces visibles de Figma, de los videos y de los anexos, el Sprint Backlog 4 con su tablero de Trello, la evidencia de despliegue del Sprint 4, la tabla de Desarrollo de Actividades y la nueva captura del menú de cuenta.
+
 
 **Condor Sandoval, Jean Pierre**
 
-**Figura 16**
+**Figura 21**
 
 *Commits de Condor Sandoval, Jean Pierre (AV1)*
 
@@ -243,7 +293,7 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 *Descripción.* Historial de commits del 15 y el 17 de septiembre de 2026, con mensajes sobre el contenido del capítulo 4, el mock-up de la landing page, las User Personas, la User Task Matrix y el mapa de empatía, además de integraciones de la rama `develop`.
 
-**Figura 17**
+**Figura 22**
 
 *Commits de Condor Sandoval, Jean Pierre (TB1)*
 
@@ -253,7 +303,7 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 *Descripción.* Historial de tres commits del 5 de octubre de 2026 con actualizaciones del README del informe.
 
-**Figura 18**
+**Figura 23**
 
 *Commits de Condor Sandoval, Jean Pierre (AV2)*
 
@@ -263,10 +313,20 @@ A continuación, se detalla el progreso y la constancia de los *commits* realiza
 
 *Descripción.* Historial de commits de la rama `feature/sprint-3`, con la visión general de la implementación (5.1), la evidencia de desarrollo del Sprint 3 con las tablas de commits y sus 18 capturas (5.2.3.4) y la documentación de los servicios (5.2.3.6).
 
+**Figura 24**
+
+*Commits de Condor Sandoval, Jean Pierre (TB2)*
+
+<p align="center"><img src="../assets/commits/tb2-commits-jean.png" alt="Commits de Condor Sandoval, Jean Pierre (TB2)" width="600"></p>
+
+*Nota.* Captura de GitHub (2026).
+
+*Descripción.* Historial de commits de jeanpcs en `develop` entre el 25 y el 28 de noviembre de 2026: las historias y los escenarios en inglés con el goal SMART del Impact Mapping, el Sprint Goal y el backlog del Sprint 3 en inglés, los enlaces de la gestión de configuración, la versión 1.6.0, la evidencia de desarrollo y la colaboración del Sprint 4, los perfiles del equipo y la versión 1.7.1.
+
 
 **Domenack Angeles, Miguel**
 
-**Figura 19**
+**Figura 25**
 
 *Commits de Domenack Angeles, Miguel (AV1)*
 
